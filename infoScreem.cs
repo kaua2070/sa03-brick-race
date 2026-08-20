@@ -23,7 +23,7 @@ namespace BrickCarRace
             Console.WriteLine();
             Console.WriteLine("  === INSTRUÇÕES ===");
             Console.WriteLine();
-            Console.WriteLine("  Seu carro corre em 3 faixas e tijolos caem em sua direção.");
+            Console.WriteLine("  Seu carro corre em 2 faixas e tijolos caem em sua direção.");
             Console.WriteLine("  Desvie mudando de faixa para não bater!");
             Console.WriteLine();
             Console.WriteLine("  Controles:");
