@@ -24,8 +24,8 @@ namespace BrickCarRace
             UpdateDifficulty();
         }
 
-        // Aumenta a dificuldade a cada 5 pontos: ticks mais rápidos
-        // e tijolos nascendo com mais frequência.
+        // Aumenta a dificuldade a cada 5 pontos
+       
         private void UpdateDifficulty()
         {
             if (Score > 0 && Score % 5 == 0 && TickMs > 60)
