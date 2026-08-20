@@ -38,21 +38,12 @@ namespace BrickCarRace
             }
         }
 
-        // ATENÇÃO: hoje a faixa é 100% aleatória (Rng.Next).
-        // Este é o lugar certo para implementar a regra de
-        // "evitar bloqueios impossíveis" combinada com o time
-        // (ex.: não deixar duas faixas diferentes bloqueadas ao
-        // mesmo tempo quando o carro não teria tempo de desviar).
-        private int ChooseLane(int laneCount)
+                private int ChooseLane(int laneCount)
         {
             return rng.Next(laneCount);
         }
 
-        // Move todos os tijolos uma linha para baixo.
-        // onReachedCarRow é chamado para cada tijolo que chega na
-        // linha do carro (quem decide se colidiu é a classe Car).
-        // Retorna quantos tijolos passaram sem bater (pontos ganhos).
-        public int Advance(int trackHeight, Func<Brick, bool> onReachedCarRow)
+                public int Advance(int trackHeight, Func<Brick, bool> onReachedCarRow)
         {
             int scored = 0;
             for (int i = bricks.Count - 1; i >= 0; i--)
